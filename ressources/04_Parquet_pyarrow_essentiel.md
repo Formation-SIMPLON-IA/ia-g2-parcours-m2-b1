@@ -143,7 +143,7 @@ print(f"OK — Parquet {PQ.stat().st_size / 1024:.1f} Ko ({ratio:.1f}x plus comp
 ## Pour aller plus loin
 
 - **Doc officielle pandas — Parquet** : [pandas.read_parquet](https://pandas.pydata.org/docs/reference/api/pandas.read_parquet.html)
-- **Doc officielle pyarrow** : [Parquet format](https://arrow.apache.org/docs/python/parquet.html)
+- **Doc officielle pyarrow** : [documentation Python](https://arrow.apache.org/docs/python/) (rubrique Parquet)
 - **Comparatif Parquet vs CSV vs Feather** : [Comparing Pandas Dataframes…](https://towardsdatascience.com/the-best-format-to-save-pandas-data-414dca023e0d)
   (article daté mais toujours d'actualité)
 - Pour aller bien plus loin : **Apache Arrow** (le format en mémoire derrière

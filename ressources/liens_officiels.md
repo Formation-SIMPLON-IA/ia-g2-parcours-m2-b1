@@ -15,7 +15,7 @@ Dernière vérification : 2026-06-10
   - État : ✅ vérifié le 2026-05-25
 - **pandas — Parquet I/O** : <https://pandas.pydata.org/docs/user_guide/io.html#io-parquet>
   - État : ✅ vérifié le 2026-05-25
-- **PyArrow — Parquet format** : <https://arrow.apache.org/docs/python/parquet.html>
+- **PyArrow — documentation Python** : <https://arrow.apache.org/docs/python/>
   - État : ✅ vérifié le 2026-05-25
 - **seaborn — tutorial** : <https://seaborn.pydata.org/tutorial.html>
   - État : ✅ vérifié le 2026-05-25
